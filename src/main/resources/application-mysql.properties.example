@@ -1,0 +1,4 @@
+# Copie este arquivo para application-mysql.properties e preencha com seus dados locais
+spring.datasource.url=jdbc:mysql://localhost:3306/SEU_BANCO
+spring.datasource.username=SEU_USUARIO
+spring.datasource.password=SUA_SENHA
